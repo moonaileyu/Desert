@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Десерти</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Manrope', sans-serif;
+            background-color: #f7f1eb;
+            color: #382d30;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 6%;
+            background-color: #632b40;
+            color: #fffaf5;
+        }
+
+        header h2 {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #fffaf5;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        main {
+            max-width: 1250px;
+            margin: 35px auto;
+            padding: 0 25px;
+        }
+
+        h1 {
+            margin-bottom: 8px;
+            color: #632b40;
+            font-size: 32px;
+        }
+
+        .description {
+            margin: 0 0 35px;
+            color: #817477;
+            font-size: 14px;
+        }
+
+        .desserts-section {
+            margin-bottom: 45px;
+        }
+
+        .desserts-section h2 {
+            margin-bottom: 20px;
+            color: #632b40;
+            font-size: 22px;
+        }
+
+        .desserts-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .dessert-card {
+            background-color: #fffaf5;
+            border: 1px solid #e5d8d0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .dessert-image {
+            height: 185px;
+            overflow: hidden;
+        }
+
+        .dessert-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .dessert-info {
+            padding: 15px;
+        }
+
+        .dessert-category {
+            margin: 0 0 8px;
+            color: #98717e;
+            font-size: 12px;
+        }
+
+        .dessert-info h3 {
+            min-height: 40px;
+            margin: 0 0 12px;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .dessert-details {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #eee3dc;
+            padding-top: 10px;
+        }
+
+        .dessert-price {
+            color: #782d45;
+            font-weight: bold;
+        }
+
+        .dessert-weight {
+            color: #867c78;
+            font-size: 13px;
+        }
+
+        @media (max-width: 900px) {
+            .desserts-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            main {
+                padding: 0 15px;
+            }
+
+            header {
+                padding: 18px 15px;
+            }
+
+            nav {
+                gap: 12px;
+            }
+
+            .desserts-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>ДЕСЕРТИ</h2>
+
+        <nav>
+            <a href="#all-desserts">Каталог</a>
+            <a href="#available-desserts">В наявності</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Каталог десертів</h1>
+
+        <p class="description">
+            Торти, тістечка, випічка та інші десерти.
+        </p>
+
+        <section class="desserts-section">
+            <h2>Усі десерти</h2>
+            <div class="desserts-container" id="all-desserts"></div>
+        </section>
+
+        <section class="desserts-section">
+            <h2>Десерти в наявності</h2>
+            <div class="desserts-container" id="available-desserts"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
